@@ -1,27 +1,19 @@
-# **Kate Miller**
-An engineering manager building and leading engineering teams at Apple Inc
+# **BITRA HEMANTH**
+Site Reliability Engineer at [DBS Tech India](https://www.dbs.com/dbstechindia/index.html)(DBS Bank)
 
 ## Work Experience
 
-### Apple Inc
-->_Copenhagen_
+### [DBS Tech India](https://www.dbs.com/dbstechindia/index.html)
+->_Hyderabad_
 
-**Engineering Manager**
-->_Jan 2019 to Present_
+**eFx Application Specialist Developer**
+->_Aug 2021 to Present_
 
 - Increased engineering staff's operating efficiency by providing structure, operating procedures, engineering tools, guidelines, and handbooks.
 - Contributed to company-wide engineering initiatives
 - Supported the engineering and product teams to achieve a high level of technical quality, reliability, and ease-of-use.
 
-**Backend Engineer, Financial Data**
-->_April 2018 to December 2018_
-
-- Built large-scale (petabyte-size) financial data platform/solution/pipelines using Big Data technologies
-- Worked cross-functionally with many teams: Engineering, Treasury, Finance, Accounting, etc.
-- Worked on systems critical to future operation, with impact over billions of dollars of payments volume.
-- Developed a deep understanding of modern payments and financial technology across many countries.
-
-### Stripe
+### [Societe Generale Global Solution Centre](https://www.societegenerale.asia/en/country-details/country/india-2/)
 ->_San Francisco, CA_
 
 **Full Stack Engineer**
@@ -30,6 +22,14 @@ An engineering manager building and leading engineering teams at Apple Inc
 - Responsible for developing, maintaining internal web applications
 - Collaborated with technical and business staff in design, development, testing and implementation
 - Set up, managed and monitored systems to ensure business continuity
+
+**Backend Engineer, Financial Data**
+->_April 2018 to December 2018_
+
+- Built large-scale (petabyte-size) financial data platform/solution/pipelines using Big Data technologies
+- Worked cross-functionally with many teams: Engineering, Treasury, Finance, Accounting, etc.
+- Worked on systems critical to future operation, with impact over billions of dollars of payments volume.
+- Developed a deep understanding of modern payments and financial technology across many countries.
 
 ### Bloomberg
 ->_New York, NY_
