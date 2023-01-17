@@ -4,7 +4,7 @@ Site Reliability Engineer at [DBS Tech India](https://www.dbs.com/dbstechindia/i
 ## Work Experience
 
 ### [DBS Tech India](https://www.dbs.com/dbstechindia/index.html)
-->_Hyderabad_
+->_Hyderabad, India_
 
 **eFx Application Specialist Developer**
 ->_Aug 2021 to Present_
@@ -14,7 +14,7 @@ Site Reliability Engineer at [DBS Tech India](https://www.dbs.com/dbstechindia/i
 - Supported the engineering and product teams to achieve a high level of technical quality, reliability, and ease-of-use.
 
 ### [Societe Generale Global Solution Centre](https://www.societegenerale.asia/en/country-details/country/india-2/)
-->_San Francisco, CA_
+->_Bangalore, India_
 
 **Full Stack Engineer**
 -> _September 2016 to March 2018_
