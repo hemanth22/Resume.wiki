@@ -49,10 +49,8 @@ Management: `Kanban Methodology` `Scrum`
 ## Education
 
 ### Hyderabad Institute of Technology and Management
-
 ->_2011-2015_
-
-**Bachelor of Technology (BTech)**, _Hyderabad, India_
+**Bachelor of Technology on Electronic and Communication Engineering**, _Hyderabad, India_
 
 
 ---
