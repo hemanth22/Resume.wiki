@@ -48,7 +48,7 @@ Management: `Kanban Methodology` `Scrum`
 
 ## Education
 
-### JNTUH
+### Hyderabad Institute of Technology and Management
 
 ->_2011-2015_
 
