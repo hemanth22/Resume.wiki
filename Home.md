@@ -42,21 +42,21 @@ Site Reliability Engineer at [DBS Tech India](https://www.dbs.com/dbstechindia/i
 
 ## Skills
 
-Technical: `Python` `Go` `Microservices Architecture`
+Technical: `Python` `shell scripting` `Kubernetes` `podman` `git` `jenkins` `ansible`
 
 Management: `Kanban Methodology` `Scrum`
 
 ## Education
 
-### Carnegie Mellon University
-->_2014-2016_
-**Masters of Computer Science**, _Pittsburgh, Pennsylvania_
+### JNTUH
 
-### The State University of NY
-->_2010 - 2014_
-**Bachelor of Engineering**,  _Oswego, New York_
+->_2011-2015_
+
+**Bachelor of Technology (BTech)**, _Hyderabad, India_
+
 
 ---
 
-||: Email: **<katemiller@gmail.com>** || Phone: **+123 456 789** || Website: **[katemiller.com](katemiller.com)** :||
+| Email: **<hemanthbitra@live.com>** | Phone: **+91 733 075 6164** | Website: **[bitroid.in](bitroid.in)** |
+|---|---|---|
 
