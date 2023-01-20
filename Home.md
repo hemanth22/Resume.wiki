@@ -69,11 +69,11 @@ Management: `Kanban Methodology` `Scrum`
 ->_2011-2015_
 **Bachelor of Technology on Electronic and Communication Engineering**, _Hyderabad, India_
 
----
+## Personal Details
+
+**Date of Birth:** 22nd June 1993
+
 
 | Email: **<hemanthbitra@live.com>** | Phone: **+91 733 075 6164** | Website: **[bitroid.in](bitroid.in)** |
 |---|---|---|
 
-## Personal Details
-
-**Date of Birth:** 22nd June 1993
