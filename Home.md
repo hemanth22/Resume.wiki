@@ -13,6 +13,12 @@ Site Reliability Engineer at [DBS Tech India](https://www.dbs.com/dbstechindia/i
 - Contributed to company-wide engineering initiatives
 - Supported the engineering and product teams to achieve a high level of technical quality, reliability, and ease-of-use.
 
+**Certifications**
+
+![CKA](https://raw.githubusercontent.com/hemanth22/Images/master/cka-certified-kubernetes-administrator.png)  
+#### [CKA Certificate link](https://www.credly.com/badges/8d975c03-cb2a-454d-9f72-3d5c63e84561/public_url)
+
+
 ### [Societe Generale Global Solution Centre](https://www.societegenerale.asia/en/country-details/country/india-2/)
 ->_Bangalore, India_
 
