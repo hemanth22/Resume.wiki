@@ -38,6 +38,7 @@ Site Reliability Engineer at [DBS Tech India](https://www.dbs.com/dbstechindia/i
 - Developed a deep understanding of modern payments and financial technology across many countries.
 
 **Certifications**
+![DevOps](https://raw.githubusercontent.com/hemanth22/Images/master/devops_image.png)
 #### [DevOps Certificate link](https://raw.githubusercontent.com/hemanth22/Images/master/DevOpsCertificate.jpg)
 
 
