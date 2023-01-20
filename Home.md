@@ -16,12 +16,16 @@ Troubleshooting in OpenShift
 - Automation of manual tasks / activity with shellscripting and python scripting in PROD and UAT, 
 - Scheduling and Co-ordinating OS, MariaDB, Openshift patching activity for production and UAT.
 
+**Challengences Solved**
+
+**Problem Statement**
+
+**Solution**
 
 **Certifications**
 
 ![CKA](https://raw.githubusercontent.com/hemanth22/Images/master/cka-certified-kubernetes-administrator.png)  
 #### [CKA Certificate link](https://www.credly.com/badges/8d975c03-cb2a-454d-9f72-3d5c63e84561/public_url)
-
 
 ### [Societe Generale Global Solution Centre](https://www.societegenerale.asia/en/country-details/country/india-2/)
 ->_Bangalore, India_
