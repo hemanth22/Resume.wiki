@@ -9,6 +9,12 @@ Site Reliability Engineer at [DBS Tech India](https://www.dbs.com/dbstechindia/i
 **eFx Application Specialist Developer**
 ->_Aug 2021 to Present_
 
+- Debugging and Supporting front office forex trade tickets issues in production.  
+- Deployment activity like deploying microservices in openshift, mariadb database patching, OS patching.
+Troubleshooting in OpenShift
+- Investigation, troubleshooting & debugging pricing issue, booking issue for vendor Applications ET2 (RET) , and other internal applications trading issues.
+- Automation of manual tasks / activity with shellscripting and python scripting in PROD and UAT, 
+- Scheduling and Co-ordinating OS, MariaDB, Openshift patching activity for production and UAT.
 
 
 **Certifications**
@@ -23,7 +29,7 @@ Site Reliability Engineer at [DBS Tech India](https://www.dbs.com/dbstechindia/i
 **Specialist Software Engineer - DevOps**
 -> _April 2021 to August 2021_
 
-- Expertise on X-ONE Trade Application on multiple asset classes: IRD, CDV, Equity, Forex.
+- Expertise on X-ONE Trading Suite Application on multiple asset classes: IRD, CDV, Equity, Forex.
 
 **Specialist Support Enginer**
 ->_April 2019 to March 2021_
