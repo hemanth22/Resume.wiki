@@ -27,7 +27,7 @@ Troubleshooting in OpenShift
 ->_Bangalore, India_
 
 **Specialist Software Engineer - DevOps**
--> _April 2021 to August 2021_
+->_April 2021 to August 2021_
 
 - Expertise on X-ONE Trading Suite Application on multiple asset classes: IRD, CDV, Equity, Forex.
 - Expertise on Trade Life Cycle
