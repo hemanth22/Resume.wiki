@@ -30,6 +30,7 @@ Troubleshooting in OpenShift
 -> _April 2021 to August 2021_
 
 - Expertise on X-ONE Trading Suite Application on multiple asset classes: IRD, CDV, Equity, Forex.
+- Expertise on Trade Life Cycle
 
 **Specialist Support Enginer**
 ->_April 2019 to March 2021_
