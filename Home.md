@@ -60,7 +60,7 @@ Troubleshooting in OpenShift
 
 ## Skills
 
-Technical: `Python` `shell scripting` `Kubernetes` `podman` `git` `jenkins` `ansible`
+Technical: `Python` `Unix` `SQL` `shell scripting` `Kubernetes` `podman` `git` `jenkins` `ansible`
 
 Management: `Kanban Methodology` `Scrum`
 
