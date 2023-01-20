@@ -62,3 +62,6 @@ Management: `Kanban Methodology` `Scrum`
 | Email: **<hemanthbitra@live.com>** | Phone: **+91 733 075 6164** | Website: **[bitroid.in](bitroid.in)** |
 |---|---|---|
 
+## Personal Details
+
+**Date of Birth:** 22nd June 1993
