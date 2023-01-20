@@ -45,15 +45,6 @@ Site Reliability Engineer at [DBS Tech India](https://www.dbs.com/dbstechindia/i
 - Worked on systems critical to future operation, with impact over billions of dollars of payments volume.
 - Developed a deep understanding of modern payments and financial technology across many countries.
 
-### Bloomberg
-->_New York, NY_
-
-**Software Engineer Intern**
-->_June 2016 to August 2016_
-
-- Worked on Bloomberg's platform to enhance the user experience
-- Proactively participated in the team's weekly meetings and conducted reports on the project's progress
-
 ## Skills
 
 Technical: `Python` `shell scripting` `Kubernetes` `podman` `git` `jenkins` `ansible`
@@ -65,7 +56,6 @@ Management: `Kanban Methodology` `Scrum`
 ### Hyderabad Institute of Technology and Management
 ->_2011-2015_
 **Bachelor of Technology on Electronic and Communication Engineering**, _Hyderabad, India_
-
 
 ---
 
