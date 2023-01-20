@@ -22,15 +22,23 @@ Site Reliability Engineer at [DBS Tech India](https://www.dbs.com/dbstechindia/i
 ### [Societe Generale Global Solution Centre](https://www.societegenerale.asia/en/country-details/country/india-2/)
 ->_Bangalore, India_
 
-**Full Stack Engineer**
--> _September 2016 to March 2018_
+**Specialist Software Engineer - DevOps**
+-> _April 2021 to August 2021_
 
 - Responsible for developing, maintaining internal web applications
 - Collaborated with technical and business staff in design, development, testing and implementation
 - Set up, managed and monitored systems to ensure business continuity
 
-**Backend Engineer, Financial Data**
-->_April 2018 to December 2018_
+**Specialist Support Enginer**
+->_April 2019 to March 2021_
+
+- Built large-scale (petabyte-size) financial data platform/solution/pipelines using Big Data technologies
+- Worked cross-functionally with many teams: Engineering, Treasury, Finance, Accounting, etc.
+- Worked on systems critical to future operation, with impact over billions of dollars of payments volume.
+- Developed a deep understanding of modern payments and financial technology across many countries.
+
+**Support Engineer**
+->_August 2016 to April 2019_
 
 - Built large-scale (petabyte-size) financial data platform/solution/pipelines using Big Data technologies
 - Worked cross-functionally with many teams: Engineering, Treasury, Finance, Accounting, etc.
