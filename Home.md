@@ -16,11 +16,19 @@ Troubleshooting in OpenShift
 - Automation of manual tasks / activity with shellscripting and python scripting in PROD and UAT, 
 - Scheduling and Co-ordinating OS, MariaDB, Openshift patching activity for production and UAT.
 
-**Challengences Solved**
+**Challengences**
 
 **Problem Statement**
 
+For ET2 Forex Application, one of the module called RFQ (Request for Quote) program,  
+we perform live verification using __SOAP UI__ and __PostMan__ with XML Rest API,  
+but organization discontinued the software the current project.  
+We have to create some tool which can help to perform live verification even through command line or GUI.  
+
 **Solution**
+
+Written a python program to execute in commmand line to read XML Rest API  
+and call the API and display the output in the command line.  
 
 **Certifications**
 
