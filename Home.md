@@ -9,9 +9,7 @@ Site Reliability Engineer at [DBS Tech India](https://www.dbs.com/dbstechindia/i
 **eFx Application Specialist Developer**
 ->_Aug 2021 to Present_
 
-- Increased engineering staff's operating efficiency by providing structure, operating procedures, engineering tools, guidelines, and handbooks.
-- Contributed to company-wide engineering initiatives
-- Supported the engineering and product teams to achieve a high level of technical quality, reliability, and ease-of-use.
+
 
 **Certifications**
 
@@ -25,17 +23,17 @@ Site Reliability Engineer at [DBS Tech India](https://www.dbs.com/dbstechindia/i
 **Specialist Software Engineer - DevOps**
 -> _April 2021 to August 2021_
 
-- Responsible for developing, maintaining internal web applications
-- Collaborated with technical and business staff in design, development, testing and implementation
-- Set up, managed and monitored systems to ensure business continuity
+- Expertise on X-ONE Trade Application on multiple asset classes: IRD, CDV, Equity, Forex.
 
 **Specialist Support Enginer**
 ->_April 2019 to March 2021_
 
-- Built large-scale (petabyte-size) financial data platform/solution/pipelines using Big Data technologies
-- Worked cross-functionally with many teams: Engineering, Treasury, Finance, Accounting, etc.
-- Worked on systems critical to future operation, with impact over billions of dollars of payments volume.
-- Developed a deep understanding of modern payments and financial technology across many countries.
+- Managing X-ONE Application escalations.
+- Supporting Legacy to X-ONE migration.
+- Supporting X-ONE Application Transversal topics like IRD, CDV, Forex, Equity, FixedIncome.
+- Automating monitoring with elasticsearch and kibana.
+- Automating daily/morning check and manual tasks.
+
 
 **Certifications**
 ![DevOps](https://raw.githubusercontent.com/hemanth22/Images/master/devops_image.png)
@@ -45,10 +43,13 @@ Site Reliability Engineer at [DBS Tech India](https://www.dbs.com/dbstechindia/i
 **Support Engineer**
 ->_August 2016 to April 2019_
 
-- Built large-scale (petabyte-size) financial data platform/solution/pipelines using Big Data technologies
-- Worked cross-functionally with many teams: Engineering, Treasury, Finance, Accounting, etc.
-- Worked on systems critical to future operation, with impact over billions of dollars of payments volume.
-- Developed a deep understanding of modern payments and financial technology across many countries.
+- X-One is a Trading Application suite.
+- Deals are also booked from different external platforms such as markitwire are captured and pushed to X-ONE from FO to BO activity.
+- Fixing issues on Paper confirmation and Electronic confirmation like DTCC activity in X-ONE application for IRD and CDV.
+- Good understanding on FPML.
+- CLS reconiliation for settlement in creder and CDS Roll out.
+- Understanding on accounting schema as per IFRS and IAS standards in X-ONE IRD and CDV accounting process.
+- Fixing Accounting and Inventory breaks, Settlement and accounting breaks, Market Economic valuation and accounting valuation breaks.
 
 ## Skills
 
