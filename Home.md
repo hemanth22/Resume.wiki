@@ -53,6 +53,29 @@ and call the API and display the output in the command line.
 - Automating monitoring with elasticsearch and kibana.
 - Automating daily/morning check and manual tasks.
 
+**Challengences**
+
+**Problem Statement**
+ftr automation
+
+**Solution**
+
+**Problem Statement**
+lucence query to connect to elasticsearch to report jobs status
+
+**Solution**
+
+
+**Problem Statement**
+
+We get files from upstream which contains critical data for processing end of month report.  
+But sometime upstreams sent zero data files and halt processed files which was creating accounting reconciliation breaks for end of month
+
+**Solution**
+
+- First we took file size on a average which provide every month.
+- Using autosys , we have create a filewatcher to monitor zero data and  
+  partial data file size and fail it to prevent data integration and get an alert to the team  
 
 **Certifications**
 ![DevOps](https://raw.githubusercontent.com/hemanth22/Images/master/devops_image.png)
