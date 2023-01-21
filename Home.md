@@ -57,9 +57,9 @@ We have to create some tool which can help to perform live verification even thr
 
 **Problem Statement**  
 
-Once there was a production issue, were there was huge difference in number of lines of data from previous and current month.
-Upstreams application don't have any option to check on the difference of the file.
-We have to check manually as per the Finance team request, or else it will impacting Monthly regulatory reporting
+Once there was a production issue, were there was huge difference in number of lines of data from previous and current month.  
+Upstreams application don't have any option to check on the difference of the file.  
+We have to check manually as per the Finance team request, or else it will impacting Monthly regulatory reporting.  
 
 **Solution**  
 
@@ -69,9 +69,9 @@ We have to check manually as per the Finance team request, or else it will impac
 
 **Problem Statement**  
 
-On daily basis, we sent multiple file to file transfer system (i.e. UI created with IBM SFG),
-through this portal we can see number files are sent and timing details,
-but it display 10 records only at once, but we want to check 150 file at once if anything to check.
+On daily basis, we sent multiple file to file transfer system (i.e. UI created with IBM SFG),  
+through this portal we can see number files are sent and timing details,  
+but it display 10 records only at once, but we want to check 150 file at once if anything to check.  
 
 **Solution**  
 
@@ -81,9 +81,9 @@ but it display 10 records only at once, but we want to check 150 file at once if
 
 **Problem Statement**  
 
-We have few critical jobs in production, we need to check manually in autosys UI,
-due to some code issue, job doesn't fail properly and it will be in running state in autosys UI,
-even the fix is applied behavior job is still same, but it need to be verified on daily basis.
+We have few critical jobs in production, we need to check manually in autosys UI,  
+due to some code issue, job doesn't fail properly and it will be in running state in autosys UI,  
+even the fix is applied behavior job is still same, but it need to be verified on daily basis.  
 
 **Solution**  
 
@@ -93,7 +93,7 @@ even the fix is applied behavior job is still same, but it need to be verified o
 **Problem Statement**  
 
 We get files from upstream which contains critical data for processing of daily end of month report for india regulatory reporting.  
-But sometime upstreams sent zero data files and halt processed files which was creating accounting reconciliation breaks for end of month.
+But sometime upstreams sent zero data files and halt processed files which was creating accounting reconciliation breaks for end of month.  
 
 **Solution**  
 
