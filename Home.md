@@ -69,8 +69,8 @@ We have to check manually as per the Finance team request, or else it will impac
 
 **Problem Statement**  
 
-On daily basis, we sned multiple files to file transfer system (i.e. UI created with IBM SFG),  
-through this portal we can see number of files are sent and timing details,  
+On daily basis, we send multiple files to file transfer system (i.e. UI created with IBM SFG),  
+through this portal, we can see number of files are sent and timing details,  
 but it display 10 records only at once, but we want to check 150 files at once.  
 
 **Solution**  
