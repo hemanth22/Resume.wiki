@@ -56,6 +56,18 @@ and call the API and display the output in the command line.
 **Challengences**
 
 **Problem Statement**
+
+Once there was a production issue, were there was huge difference in number of lines of data from previous and current month.
+Upstreams application don't have any option to check on the difference of the file.
+We have to check manually as per the Finance team request, or else it will impacting Monthly regulatory reporting
+
+**Solution**
+
+- I have created a python program that will compare the data between last working day of the last month data and last working of the current month data folders
+- sends difference of data mail to upstream to confirm, if data quality difference is fine
+- if fine,we will integrate upstream data, or else upstream will verify the data again.
+
+**Problem Statement**
 On daily basis, we sent multiple file to file transfer system (i.e. UI created with IBM SFG),
 through this portal we can see number files are sent and timing details,
 but it display 10 records only at once, but we want to check 150 file at once if anything to check.
