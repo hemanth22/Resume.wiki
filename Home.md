@@ -57,27 +57,27 @@ We have to create some tool which can help to perform live verification even thr
 
 **Problem Statement**  
 
-Once there was a production issue, were there was huge difference in number of lines of data from previous and current month.  
+Once there was a production issue, there was huge difference between number of lines and filesize of data from previous and current month.  
 Upstreams application don't have any option to check on the difference of the file.  
 We have to check manually as per the Finance team request, or else it will impacting Monthly regulatory reporting.  
 
 **Solution**  
 
 - I have created a python program that will compare the data between last working day of the last month data and last working of the current month data folders
-- sends difference of data mail to upstream to confirm, if data quality difference is fine
-- if fine,we will integrate upstream data, or else upstream will verify the data again.
+- sends difference of data through mail to upstream to confirm, if data quality difference is fine
+- if fine, we will integrate upstream data, or else upstream will verify the data again.
 
 **Problem Statement**  
 
-On daily basis, we sent multiple file to file transfer system (i.e. UI created with IBM SFG),  
-through this portal we can see number files are sent and timing details,  
-but it display 10 records only at once, but we want to check 150 file at once if anything to check.  
+On daily basis, we sned multiple files to file transfer system (i.e. UI created with IBM SFG),  
+through this portal we can see number of files are sent and timing details,  
+but it display 10 records only at once, but we want to check 150 files at once.  
 
 **Solution**  
 
-- I have create a python program to create a daily end of the day report, to connect to file transfer system
-- get the data from file transfer system, data file response will be json
-- we parse the json data in to table format in regional wise and sent to team.
+- I have created a python program to create a daily end of the day report, to connect to file transfer system
+- get the data from file transfer system, but response will be in json format
+- we parse the json data into table format in regional wise and final mail is sent to our team.
 
 **Problem Statement**  
 
@@ -93,7 +93,7 @@ even the fix is applied behavior job is still same, but it need to be verified o
 **Problem Statement**  
 
 We get files from upstream which contains critical data for processing of daily end of month report for india regulatory reporting.  
-But sometime upstreams sent zero data files and halt processed files which was creating accounting reconciliation breaks for end of month.  
+But sometime upstreams sent zero data files and half processed files which was creating accounting reconciliation breaks for end of month.  
 
 **Solution**  
 
