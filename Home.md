@@ -90,7 +90,7 @@ even the fix is applied behavior job is still same, but it need to be verified o
 
 **Problem Statement**
 
-We get files from upstream which contains critical data for processing end of month report.  
+We get files from upstream which contains critical data for processing of daily end of month report for india regulatory reporting.  
 But sometime upstreams sent zero data files and halt processed files which was creating accounting reconciliation breaks for end of month.
 
 **Solution**
