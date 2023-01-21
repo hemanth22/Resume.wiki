@@ -16,21 +16,21 @@ Troubleshooting in OpenShift
 - Automation of manual tasks / activity with shellscripting and python scripting in PROD and UAT, 
 - Scheduling and Co-ordinating OS, MariaDB, Openshift patching activity for production and UAT.
 
-**Challengences**
+### Challengences  
 
-**Problem Statement**
+**Problem Statement**  
 
 For ET2 Forex Application, one of the module called RFQ (Request for Quote) program,  
 we perform live verification using __SOAP UI__ and __PostMan__ with XML Rest API,  
 but organization discontinued the software the current project.  
 We have to create some tool which can help to perform live verification even through command line or GUI.  
 
-**Solution**
+**Solution**  
 
 Written a python program to execute in commmand line to read XML Rest API  
 and call the API and display the output in the command line.  
 
-**Certifications**
+**Certifications**  
 
 ![CKA](https://raw.githubusercontent.com/hemanth22/Images/master/cka-certified-kubernetes-administrator.png)  
 #### [CKA Certificate link](https://www.credly.com/badges/8d975c03-cb2a-454d-9f72-3d5c63e84561/public_url)
@@ -53,47 +53,49 @@ and call the API and display the output in the command line.
 - Automating monitoring with elasticsearch and kibana.
 - Automating daily/morning check and manual tasks.
 
-**Challengences**
+**Challengences**  
 
-**Problem Statement**
+**Problem Statement**  
 
 Once there was a production issue, were there was huge difference in number of lines of data from previous and current month.
 Upstreams application don't have any option to check on the difference of the file.
 We have to check manually as per the Finance team request, or else it will impacting Monthly regulatory reporting
 
-**Solution**
+**Solution**  
 
 - I have created a python program that will compare the data between last working day of the last month data and last working of the current month data folders
 - sends difference of data mail to upstream to confirm, if data quality difference is fine
 - if fine,we will integrate upstream data, or else upstream will verify the data again.
 
-**Problem Statement**
+**Problem Statement**  
+
 On daily basis, we sent multiple file to file transfer system (i.e. UI created with IBM SFG),
 through this portal we can see number files are sent and timing details,
 but it display 10 records only at once, but we want to check 150 file at once if anything to check.
 
-**Solution**
+**Solution**  
 
 - I have create a python program to create a daily end of the day report, to connect to file transfer system
 - get the data from file transfer system, data file response will be json
 - we parse the json data in to table format in regional wise and sent to team.
 
-**Problem Statement**
+**Problem Statement**  
+
 We have few critical jobs in production, we need to check manually in autosys UI,
 due to some code issue, job doesn't fail properly and it will be in running state in autosys UI,
 even the fix is applied behavior job is still same, but it need to be verified on daily basis.
 
-**Solution**
+**Solution**  
 
 - For this issue, i have written a lucence query, that will fetch the jobs status from elasticsearch 
 - creates a report in mail and sends mail specific intervals of time and end of day report.
 
-**Problem Statement**
+**Problem Statement**  
 
 We get files from upstream which contains critical data for processing of daily end of month report for india regulatory reporting.  
 But sometime upstreams sent zero data files and halt processed files which was creating accounting reconciliation breaks for end of month.
 
-**Solution**
+**Solution**  
 
 - First we took average file size which we recieve from upstream every month.
 - Using autosys, we have create a filewatcher to monitor zero data and  
