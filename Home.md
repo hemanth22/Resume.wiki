@@ -56,25 +56,35 @@ and call the API and display the output in the command line.
 **Challengences**
 
 **Problem Statement**
-ftr automation
+On daily basis, we sent multiple file to file transfer system (i.e. UI created with IBM SFG),
+through this portal we can see number files are sent and timing details,
+but it display 10 records only at once, but we want to check 150 file at once if anything to check.
 
 **Solution**
+
+- I have create a python program to create a daily end of the day report, to connect to file transfer system
+- get the data from file transfer system, data file response will be json
+- we parse the json data in to table format in regional wise and sent to team.
 
 **Problem Statement**
-lucence query to connect to elasticsearch to report jobs status
+We have few critical jobs in production, we need to check manually in autosys UI,
+due to some code issue, job doesn't fail properly and it will be in running state in autosys UI,
+even the fix is applied behavior job is still same, but it need to be verified on daily basis.
 
 **Solution**
 
+- For this issue, i have written a lucence query, that will fetch the jobs status from elasticsearch 
+- creates a report in mail and sends mail specific intervals of time and end of day report.
 
 **Problem Statement**
 
 We get files from upstream which contains critical data for processing end of month report.  
-But sometime upstreams sent zero data files and halt processed files which was creating accounting reconciliation breaks for end of month
+But sometime upstreams sent zero data files and halt processed files which was creating accounting reconciliation breaks for end of month.
 
 **Solution**
 
-- First we took file size on a average which provide every month.
-- Using autosys , we have create a filewatcher to monitor zero data and  
+- First we took average file size which we recieve from upstream every month.
+- Using autosys, we have create a filewatcher to monitor zero data and  
   partial data file size and fail it to prevent data integration and get an alert to the team  
 
 **Certifications**
