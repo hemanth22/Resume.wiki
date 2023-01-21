@@ -57,6 +57,19 @@ We have to create some tool which can help to perform live verification even thr
 
 **Problem Statement**  
 
+We have production where it generate around 10GB of file, which contains financial data,  
+but there is a sequencing logic for inside file which was failing to manage sequencing inside the file.  
+So it is difficult to open the file change sequence manually.  
+
+
+**Solution**  
+
+- To solve this issue, i have written a python program to change the sequencing logic in the 10GB file and save it.  
+- As per project requirement, i have learnt dotnet and re-written the logic in dotnet program and implemented in production.  
+
+
+**Problem Statement**  
+
 Once there was a production issue, there was huge difference between number of lines and filesize of data from previous and current month.  
 Upstreams application don't have any option to check on the difference of the file.  
 We have to check manually as per the Finance team request, or else it will impacting Monthly regulatory reporting.  
