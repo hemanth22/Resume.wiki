@@ -53,7 +53,7 @@ We have to create some tool which can help to perform live verification even thr
 - Automating monitoring with elasticsearch and kibana.
 - Automating daily/morning check and manual tasks.
 
-**Challengences**  
+#### challenges solved  
 
 **Problem Statement**  
 
