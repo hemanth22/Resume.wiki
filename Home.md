@@ -16,7 +16,7 @@ Troubleshooting in OpenShift
 - Automation of manual tasks / activity with shellscripting and python scripting in PROD and UAT, 
 - Scheduling and Co-ordinating OS, MariaDB, Openshift patching activity for production and UAT.
 
-### Challengences  
+#### challenges solved  
 
 **Problem Statement**  
 
