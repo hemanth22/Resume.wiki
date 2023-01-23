@@ -68,7 +68,7 @@ Management: `Kanban Methodology` `Scrum`
 ->_Hyderabad, India_
 
 **Bachelor of Technology on Electronic and Communication Engineering**
-->_2014-2016_
+->_2011-2015_
 
 ## Personal Details
 
