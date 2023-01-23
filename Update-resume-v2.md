@@ -65,7 +65,7 @@ Management: `Kanban Methodology` `Scrum`
 
 
 ### Jawaharlal Nehru Technological University Hyderabad
-->_2014-2016_
+->_2011-2015_
 **Bachelor of Technology on Electronic and Communication Engineeringe**, _Hyderabad, India_
 
 ## Personal Details
