@@ -167,3 +167,4 @@
       - Mariadb
     - Email
   - if whole ret system is wiped outed, restore the data with the help to Backup storage team
+  - Automation to reduce manual tasks
