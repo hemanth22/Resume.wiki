@@ -23,6 +23,7 @@
     - Openshift
     - Troubleshooting help to dev team
     - Live verification
+
   - Patching
     - NVA
       - Patching by co-ordinating with SA
@@ -45,5 +46,19 @@
       - LV
     - Openshift
       - LV
+    - Windows
+      - LV
+    - third party apps for NVA, Patching, Vulnerability fixes
+      - Prometheus
+      - AppDynamics
+      - imperva
+  - Diskspace provision
+    - raising disk space addition
+    - addition of parition to mount
+    - create a new mount  
+  - Database
+    - User account creations for support, application and read-only
+    - Permission grant
+
 
 - UAT
