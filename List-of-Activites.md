@@ -5,6 +5,11 @@
 - PROD
   - L2 Activity for 10 apps
   - on call
+    - batch jobs
+    - incidents
+    - application down alerts
+    - networking delays
+    - Alerts verification for VM and openshift
   - Deployments
     - Draft CR
     - Artifacts submittion
