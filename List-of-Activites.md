@@ -30,7 +30,8 @@
       - Live verification
     - thirdparty apps
       - manual deployment
-
+  - DR activity
+  - HA Flip
   - Patching
     - NVA
       - Patching by co-ordinating with SA
