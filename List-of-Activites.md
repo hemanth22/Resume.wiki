@@ -1,5 +1,17 @@
 # Societe Generale
 
+- PROD
+  - L2 Support for XOne
+    - Confirmation
+    - Settlement
+    - Accounting
+    - XOne functional
+  - XOne application BackOffice for IRD and CDV
+  - Autosys Alerts
+  - Check mail alerts
+  - End Of Month
+  - On call
+
 # DBS Tech
 
 - PROD
