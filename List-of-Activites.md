@@ -127,11 +127,11 @@
       - LV
       - UAT sign-off
      - ISMQ
-      - LV
-      - UAT sign-off
+       - LV
+       - UAT sign-off
      - Kafka
-      - LV
-      - UAT sign-off
+       - LV
+       - UAT sign-off
     - third party apps for NVA, Patching, Vulnerability fixes
       - Prometheus
       - AppDynamics
