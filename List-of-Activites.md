@@ -17,24 +17,31 @@
           - PEN test approval follow up
           - other missing report approval follow up
     - VM
+      - manual deployment
+      - manual verification of deployment
+      - Live verification
     - Openshift
     - Troubleshooting help to dev team
     - Live verification
   - Patching
     - NVA
       - Patching by co-ordinating with SA
+      - Rollback the patching if patching issues
       - LV
     - Mariadb
       - Patching by co-ordinating with SA
       - Ensure master and slave is in same position before and after patching
+      - Rollback the patching if patching issues
       - LV
     - Oracle
       - Patching by co-ordinating with SA
       - Ensure master and slave is in same position before and after patching
+      - Rollback the patching if patching issues
       - LV
     - Unix / Linux OS Patching 
       - Patching by co-ordinating with SA
       - Ensure the UAT and PROD Version patch is same
+      - Rollback the patching if patching issues
       - LV
     - Openshift
       - LV
