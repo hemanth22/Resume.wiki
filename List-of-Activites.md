@@ -136,10 +136,20 @@
      - Kafka
        - LV
        - UAT sign-off
+     - kibana
+       - LV
+       - UAT sign-off
+     - filebeat
+       - LV
+       - UAT sign-off
+     - logstash
+       - LV
+       - UAT sign-off
     - third party apps for NVA, Patching, Vulnerability fixes
       - Prometheus
       - AppDynamics
       - imperva
+
   - Diskspace provision
     - raising disk space addition
     - addition of parition to mount
