@@ -19,9 +19,9 @@
   - Presentation in Client Relationship Management call with stack holders
   - Crisis Call Management
   - Major Incident Managment
-   - MIM outage communications
-   - Fixing Major incident
-   - Postmertem Report creation
+    - MIM outage communications
+    - Fixing Major incident
+    - Postmertem Report creation
   - Audit Extractions
   - Data Extraction for BO Operation requirement
   - Critical Extraction
