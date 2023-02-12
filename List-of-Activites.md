@@ -28,6 +28,8 @@
     - Openshift
       - Troubleshooting help to dev team
       - Live verification
+    - thirdparty apps
+      - manual deployment
 
   - Patching
     - NVA
@@ -88,6 +90,8 @@
     - Openshift
       - Troubleshooting help to dev team
       - Live verification
+    - thirdparty apps
+      - manual deployment
   - Testing
     - upstream deal flow testing
     - downstream deal flow testing
