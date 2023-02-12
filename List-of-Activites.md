@@ -6,16 +6,32 @@
     - Settlement
     - Accounting
     - XOne functional
+    - Incidents
+    - Requests
+    - New Enchancements
+    - Bug fixes
   - XOne application BackOffice for IRD and CDV
   - Autosys Alerts
   - Check mail alerts
   - End Of Month
   - On call
-
+- Devops
+  - Automation of manual works with Python and dotnet core
+  - 
 # DBS Tech
 
 - PROD
   - L2 Activity for 10 apps
+    - Booking issues
+    - forex rates issues
+    - trades discarded
+    - wrong rates
+    - widen / stale rates
+    - Deal flow issues
+    - incidents
+    - requests
+    - enhancements
+    - bug fixes
   - on call
     - batch jobs
     - incidents
