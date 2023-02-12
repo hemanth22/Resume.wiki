@@ -21,7 +21,6 @@
   - Audit Extractions
   - Data Extraction for BO Operation requirement
   - Critical Extraction
-    - client default extraction
     - country default extraction
     - currency default extraction
   - On call
@@ -41,10 +40,16 @@
     - wrong rates
     - widen / stale rates
     - Deal flow issues
+    - bug fixes
+    - stopped rates feed
+    - upstream / downstream deal flow verifications
     - incidents
     - requests
     - enhancements
-    - bug fixes
+  - Extraction
+    - audit extraction
+    - block leave reports
+    - user login reports
   - on call
     - batch jobs
     - incidents
