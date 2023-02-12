@@ -13,7 +13,7 @@
   - XOne application BackOffice for IRD and CDV
   - Autosys Alerts
   - Check mail alerts
-  - End Of Month
+  - End Of Month Accounting
   - On call
 - Devops
   - Automation of manual works with Python and dotnet core
