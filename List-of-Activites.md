@@ -74,6 +74,7 @@
           - on artifacts and approvals are not in line
           - PEN test approval follow up
           - other missing report approval follow up
+    - Migrations from legacy to new application
     - VM
       - manual deployment
       - manual verification of deployment
