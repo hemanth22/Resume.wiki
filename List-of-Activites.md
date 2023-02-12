@@ -64,6 +64,69 @@
   - Database
     - User account creations for support, application and read-only
     - Permission grant
-
+  - User account creation
+  - Cyberark form
+    - Applications
+    - Database
+      - Mariadb
+    - Email
 
 - UAT
+  - Health Checks
+  - Full restarts of application
+  - Full restart of openshift microservices
+  - L2 Activity for 10 apps
+  - Deployments
+    - VM
+      - manual deployment
+      - manual verification of deployment
+      - Live verification
+    - Openshift
+      - Troubleshooting help to dev team
+      - Live verification
+  - Testing
+    - upstream deal flow testing
+    - downstream deal flow testing
+  - Patching
+    - NVA
+      - Patching by co-ordinating with SA
+      - Rollback the patching if patching issues
+      - LV
+    - Mariadb
+      - Patching by co-ordinating with SA
+      - Ensure master and slave is in same position before and after patching
+      - Rollback the patching if patching issues
+      - LV
+    - Oracle
+      - Patching by co-ordinating with SA
+      - Ensure master and slave is in same position before and after patching
+      - Rollback the patching if patching issues
+      - LV
+    - Unix / Linux OS Patching 
+      - Patching by co-ordinating with SA
+      - Ensure the UAT and PROD Version patch is same
+      - Rollback the patching if patching issues
+      - LV
+    - Openshift
+      - LV
+    - Windows
+      - LV
+    - third party apps for NVA, Patching, Vulnerability fixes
+      - Prometheus
+      - AppDynamics
+      - imperva
+  - Diskspace provision
+    - raising disk space addition
+    - addition of parition to mount
+    - create a new mount
+    - third party app support
+  - Database
+    - User account creations for support, application and read-only
+    - Permission grant
+  - User account creation
+    - third party app support
+  - Cyberark form
+    - Applications
+    - Database
+      - Mariadb
+    - Email
