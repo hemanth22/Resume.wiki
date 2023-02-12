@@ -26,8 +26,8 @@
       - manual verification of deployment
       - Live verification
     - Openshift
-    - Troubleshooting help to dev team
-    - Live verification
+      - Troubleshooting help to dev team
+      - Live verification
 
   - Patching
     - NVA
