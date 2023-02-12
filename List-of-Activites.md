@@ -53,6 +53,8 @@
       - LV
     - Windows
       - LV
+     - ISMQ
+     - Kafka
     - third party apps for NVA, Patching, Vulnerability fixes
       - Prometheus
       - AppDynamics
@@ -91,30 +93,44 @@
     - NVA
       - Patching by co-ordinating with SA
       - Rollback the patching if patching issues
+      - co-ordinating with dev team
+      - investigating on unknown ports with dev and SA
       - LV
+      - UAT sign-off
     - Mariadb
+      - co-ordinating with dev team
       - Patching by co-ordinating with SA
       - Ensure master and slave is in same position before and after patching
       - Rollback the patching if patching issues
       - LV
+      - UAT sign-off
     - Oracle
+      - co-ordinating with dev team
       - Patching by co-ordinating with SA
       - Ensure master and slave is in same position before and after patching
       - Rollback the patching if patching issues
       - LV
-    - Unix / Linux OS Patching 
+      - UAT sign-off
+    - Unix / Linux OS Patching
+      - co-ordinating with dev team
       - Patching by co-ordinating with SA
       - Ensure the UAT and PROD Version patch is same
       - Rollback the patching if patching issues
       - LV
+      - UAT sign-off
     - Openshift
       - LV
+      - UAT sign-off
     - Windows
       - LV
+      - UAT sign-off
+     - ISMQ
+     - Kafka
     - third party apps for NVA, Patching, Vulnerability fixes
       - Prometheus
       - AppDynamics
       - imperva
+     
   - Diskspace provision
     - raising disk space addition
     - addition of parition to mount
