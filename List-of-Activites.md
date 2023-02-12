@@ -54,7 +54,9 @@
     - Windows
       - LV
      - ISMQ
+       - LV
      - Kafka
+       - LV
     - third party apps for NVA, Patching, Vulnerability fixes
       - Prometheus
       - AppDynamics
@@ -125,12 +127,15 @@
       - LV
       - UAT sign-off
      - ISMQ
+      - LV
+      - UAT sign-off
      - Kafka
+      - LV
+      - UAT sign-off
     - third party apps for NVA, Patching, Vulnerability fixes
       - Prometheus
       - AppDynamics
       - imperva
-     
   - Diskspace provision
     - raising disk space addition
     - addition of parition to mount
