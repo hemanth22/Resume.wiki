@@ -16,13 +16,16 @@
   - End Of Month Accounting
   - End of Day Batch verification
   - Start of Day Alerts verification
-  - Documentations
   - Presentation in Client Relationship Management call with stack holders
   - Audit Extractions
   - Data Extraction for BO Operation requirement
   - Critical Extraction
     - country default extraction
     - currency default extraction
+  - Documentations
+    - New joiners welcome
+    - Access document
+    - SOP document
   - On call
     - Application Alerts
     - On demand US support
@@ -46,6 +49,10 @@
     - incidents
     - requests
     - enhancements
+  - Documentations
+    - New joiners welcome
+    - Access document
+    - SOP document
   - Extraction
     - audit extraction
     - block leave reports
