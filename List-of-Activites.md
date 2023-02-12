@@ -14,10 +14,23 @@
   - Autosys Alerts
   - Check mail alerts
   - End Of Month Accounting
+  - End of Day Batch verification
+  - Start of Day Alerts verification
+  - Documentations
+  - Presentation in Client Relationship Management call with stack holders
+  - Audit Extractions
+  - Data Extraction for BO Operation requirement
+  - Critical Extraction
+    - client default extraction
+    - country default extraction
+    - currency default extraction
   - On call
+    - Application Alerts
+    - On demand US support
 - Devops
   - Automation of manual works with Python and dotnet core
-  - 
+  - JIRA's presentation and prioritization with product owner
+
 # DBS Tech
 
 - PROD
