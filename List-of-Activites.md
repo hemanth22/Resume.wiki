@@ -17,6 +17,7 @@
   - End of Day Batch verification
   - Start of Day Alerts verification
   - Presentation in Client Relationship Management call with stack holders
+  - steerco meeting 
   - Crisis Call Management
   - Major Incident Managment
     - MIM outage communications
@@ -158,6 +159,7 @@
   - Patching
     - NVA
       - Patching by co-ordinating with SA
+      - Getting down time
       - Rollback the patching if patching issues
       - co-ordinating with dev team
       - investigating on unknown ports with dev and SA
