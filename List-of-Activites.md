@@ -120,16 +120,20 @@
        - LV
      - Kafka
        - LV
-    - third party apps for NVA, Patching, Vulnerability fixes
+    - third party apps for NVA, Patching, Vulnerability fixes, manual provision and upgrade
       - Prometheus
       - AppDynamics
       - imperva
+      - filebeat
+      - logstash
+
   - Diskspace provision
     - raising disk space addition
     - addition of parition to mount
     - create a new mount  
   - Database
     - User account creations for support, application and read-only
+    - create database
     - Permission grant
   - User account creation
   - Cyberark form
@@ -189,9 +193,6 @@
       - Rollback the patching if patching issues
       - LV
       - UAT sign-off
-    - Openshift
-      - LV
-      - UAT sign-off
     - Windows
       - LV
       - UAT sign-off
@@ -205,12 +206,14 @@
        - LV
        - UAT sign-off
      - filebeat
+       - manual provision and upgrade
        - LV
        - UAT sign-off
      - logstash
+       - manual provision and upgrade
        - LV
        - UAT sign-off
-    - third party apps for NVA, Patching, Vulnerability fixes
+    - third party apps for NVA, Patching, Vulnerability fixes by co-ordinating with dev and internall apps support team
       - Prometheus
       - AppDynamics
       - imperva
@@ -222,6 +225,7 @@
     - third party app support
   - Database
     - User account creations for support, application and read-only
+    - create database
     - Permission grant
   - User account creation
     - third party app support
@@ -230,5 +234,5 @@
     - Database
       - Mariadb
     - Email
-  - if whole ret system is wiped outed, restore the data with the help to Backup storage team
+  - if whole system data is wiped outed with bad code, restore the data with the help to Backup storage team
   - Automation to reduce manual tasks
