@@ -234,5 +234,5 @@
     - Database
       - Mariadb
     - Email
-  - if whole system data is wiped outed with bad code, restore the data with the help to Backup storage team
+  - if whole system data is wiped out with bad code, restore the data with the help to Backup storage team
   - Automation to reduce manual tasks
