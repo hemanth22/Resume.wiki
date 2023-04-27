@@ -120,6 +120,10 @@
        - LV
      - Kafka
        - LV
+     - EOS
+       - LV
+     - EOL
+       - LV
     - third party apps for NVA, Patching, Vulnerability fixes, manual provision and upgrade
       - Prometheus
       - AppDynamics
@@ -213,6 +217,12 @@
        - manual provision and upgrade
        - LV
        - UAT sign-off
+     - EOS
+       - LV
+       - co-ordination with SA and Dev team and business stakeholders
+     - EOL
+       - LV
+       - co-ordination with SA and Dev team and business stakeholders
     - third party apps for NVA, Patching, Vulnerability fixes by co-ordinating with dev and internall apps support team
       - Prometheus
       - AppDynamics
