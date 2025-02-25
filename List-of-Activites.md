@@ -1,4 +1,4 @@
-# Societe Generale
+# Societe Generale Global Solution Center
 
 - PROD
   - L2 Support for XOne
