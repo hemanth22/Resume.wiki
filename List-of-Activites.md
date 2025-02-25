@@ -246,3 +246,24 @@
     - Email
   - if whole system data is wiped out with bad code, restore the data with the help to Backup storage team
   - Automation to reduce manual tasks
+  - FIX Protocol Application Support and deployment
+  - https://www.marketswiki.com/wiki/Catalys
+  - https://www.globenewswire.com/news-release/2010/09/22/183067/0/en/CameronTec-Launches-Catalys-the-New-Industry-Reference-for-FIX-Ecosystems.html
+
+|Source|Destination|
+|---|---|
+|FIX|BidFX|
+|FIX|Bloomberg|
+|FIX|Bloomberg/RHUB|
+|FIX|CQG|
+|FIX|CSTP (Comstar)|
+|FIX|EBS CME STP|
+|FIX|CME STP|
+|FIX|EHKMMS|
+|FIX|ICE|
+|FIX|Maxxtrader|
+|FIX|LUCERA|
+|FIX|MarkitServ|
+|FIX|RTNS(Refinitiv)|
+|FIX|Traiana (Netlink/Harmony)|
+
