@@ -39,7 +39,7 @@
   - Automation of manual works with Python and dotnet core
   - JIRA's presentation and prioritization with product owner
 
-# DBS Tech
+# DBS Tech India
 
 - PROD
   - L2 Activity for 10 apps
