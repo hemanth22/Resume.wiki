@@ -256,8 +256,9 @@
 |FIX|BidFX|
 |FIX|Bloomberg|
 |FIX|Bloomberg/RHUB|
+|FIX|Contineo|
 |FIX|CQG|
-|FIX|CSTP (Comstar)|
+|FIX|Comstar|
 |FIX|EBS CME STP|
 |FIX|CME STP|
 |FIX|EHKMMS(Tbricks)|
